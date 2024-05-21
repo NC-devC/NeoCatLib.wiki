@@ -1,6 +1,6 @@
 NeoCatLibUtils is a main class that provides this mod.
 
-Functions:
+__Functions:__
 
 Chat utils:
 sendMessageToPlayer(String msg, Player plr):
