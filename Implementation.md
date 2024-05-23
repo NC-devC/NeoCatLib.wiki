@@ -17,7 +17,6 @@ Secondly you can simply implement API by add this line to dependencies:
 So, it would look like:
 
 **dependencies {**
-    **// NeoCatLib**
     **implementation fg.deobf("net.nc.neocatlib:neocatlib:${minecraft_version}-${neocatlibver}")**
 **}**
 
@@ -31,10 +30,8 @@ So, if you don't have this line then add it.
 
 Also add it:
 
-**# NeoCatLib**
 **neocatlibver = version**
 
 Instead of version you need to use neocatlib version. You can view it in releases page of this repository.
 Example:
-**# NeoCatLib**
 **neocatlibver = 1.0.0**
