@@ -7,9 +7,7 @@ First we need to add libs folder as a repository:
 repositories {
 
     flatDir {
-
         dir 'libs'
-
     }
 
 }
