@@ -5,9 +5,13 @@
 First we need to add libs folder as a repository:
 
 **repositories {**
+
     **flatDir {**
+
         **dir 'libs'**
+
     **}**
+
 **}**
 
 Secondly you can simply implement API by add this line to dependencies:
