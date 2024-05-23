@@ -21,8 +21,10 @@ sendGUIMessage(String msg, ServerPlayer plr):
   Sends a basic message that appears and disappears (ServerSide)
   This function can be used from server to any player.
   Example: 
-  `@SubscribeEvent`
-  `public static void onChatted(ServerChatEvent event)`
-  `{`
-    `NeoCatLibUtils.sendGUIMessage("Hey", event.getPlayer());`
-  `}`
+  ```
+  @SubscribeEvent`
+  public static void onChatted(ServerChatEvent event)`
+  {
+    NeoCatLibUtils.sendGUIMessage("Hey", event.getPlayer());
+  }
+  ```
