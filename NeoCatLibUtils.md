@@ -2,14 +2,14 @@ NeoCatLibUtils is a main class that provides this mod.
 
 Functions:
 
-__Chat utils:__
+# Chat utils:
 sendMessageToPlayer(String msg, Player plr):
   This function sends message to player.
 
 sendTranslatedMessageToPlayer(String key, Player plr):
   This function sends translated message to player.
 
-GUI utils:
+# GUI utils:
 RGBToDecimal(int r, int g, int b, int a):
   First three arguments used to create rgb colour. Latest one is alpha channel, that can be used to draw transparent text.
 
