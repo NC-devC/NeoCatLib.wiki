@@ -1,11 +1,11 @@
 NeoCatLibUtils is a main class that provides this mod.
 
 # Chat utils
-## sendMessageToPlayer(String msg, Player plr):
-  This function sends message to player.
+## sendMessageToPlayer(String msg, Player plr)
+This function sends message to player.
 
-## sendTranslatedMessageToPlayer(String key, Player plr):
-  This function sends translated message to player.
+## sendTranslatedMessageToPlayer(String key, Player plr)
+This function sends translated message to player.
 
 # GUI utils
 ## RGBToDecimal(int r, int g, int b, int a)
