@@ -20,7 +20,7 @@ So, it would look like:
     **implementation fg.deobf("net.nc.neocatlib:neocatlib:${minecraft_version}-${neocatlibver}")**
 **}**
 
-# gradle.properties:
+# gradle.properties
 
 By default, in forge 1.20.x there are a line:
 
