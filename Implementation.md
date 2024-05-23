@@ -5,13 +5,12 @@
 First we need to add libs folder as a repository:
 ```
 repositories {
-
     flatDir {
         dir 'libs'
     }
-
 }
 ```
+
 Secondly you can simply implement API by add this line to dependencies:
 
 **implementation fg.deobf("net.nc.neocatlib:neocatlib:${minecraft_version}-${neocatlibver}")**
