@@ -4,7 +4,7 @@
 
 First we need to add libs folder as a repository:
 
-**repositories {
+repositories {
 
     flatDir {
 
@@ -12,7 +12,7 @@ First we need to add libs folder as a repository:
 
     }
 
-}**
+}
 
 Secondly you can simply implement API by add this line to dependencies:
 
