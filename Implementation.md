@@ -3,7 +3,7 @@
 # build.gradle
 
 First we need to add libs folder as a repository:
-
+```
 repositories {
 
     flatDir {
@@ -11,7 +11,7 @@ repositories {
     }
 
 }
-
+```
 Secondly you can simply implement API by add this line to dependencies:
 
 **implementation fg.deobf("net.nc.neocatlib:neocatlib:${minecraft_version}-${neocatlibver}")**
