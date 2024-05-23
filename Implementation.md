@@ -36,6 +36,7 @@ Also add it:
 ```neocatlibver = version```
 
 Instead of version you need to use neocatlib version. You can view it in releases page of this repository.
+
 Example(1.20.2, first release):
 
 ```neocatlibver = 1.0.0```
