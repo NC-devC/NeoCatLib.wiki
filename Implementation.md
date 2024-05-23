@@ -4,15 +4,15 @@
 
 First we need to add libs folder as a repository:
 
-**repositories {**
+**repositories {
 
-    **flatDir {**
+    flatDir {
 
-        **dir 'libs'**
+        dir 'libs'
 
-    **}**
+    }
 
-**}**
+}**
 
 Secondly you can simply implement API by add this line to dependencies:
 
