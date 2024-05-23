@@ -13,13 +13,15 @@ repositories {
 
 Secondly you can simply implement API by add this line to dependencies:
 
-``implementation fg.deobf("net.nc.neocatlib:neocatlib:${minecraft_version}-${neocatlibver}")``
+```implementation fg.deobf("net.nc.neocatlib:neocatlib:${minecraft_version}-${neocatlibver}")```
 
 So, it would look like:
 
-``dependencies {
+```
+dependencies {
     implementation fg.deobf("net.nc.neocatlib:neocatlib:${minecraft_version}-${neocatlibver}")
-}``
+}
+```
 
 # gradle.properties
 
