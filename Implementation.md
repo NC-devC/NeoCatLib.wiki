@@ -1,6 +1,6 @@
-Create folder called "libs" in your project directory(where build.gradle located)
+1) Create folder called "libs" in your project directory(where build.gradle located)
 
-build.gradle:
+## build.gradle:
 
 First we need to add libs folder as a repository:
 
